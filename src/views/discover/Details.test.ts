@@ -28,6 +28,7 @@ const stubs = {
     ButtonFavoriteSerie: true,
     ButtonListSerie: true,
     ButtonAddToPlaylist: true,
+    ButtonDetailsSerie: true,
     ActorsRow: true,
     ImagesRow: true,
     FriendsRow: true,

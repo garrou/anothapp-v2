@@ -25,12 +25,12 @@ beforeEach(() => {
 });
 
 describe("ButtonAddSerie", () => {
-    it("shows 'Déjà ajoutée' as a disabled button when primary and already added", async () => {
+    it("shows 'Ajoutée' as a disabled button when primary and already added", async () => {
         serieComposableMocks.getSerieFromCache.mockResolvedValue({ id: 1 });
 
         const wrapper = await mountButton({ primary: true });
 
-        expect(wrapper.text()).toContain("Déjà ajoutée");
+        expect(wrapper.text()).toContain("Ajoutée");
         expect(wrapper.find("button").attributes("disabled")).toBeDefined();
     });
 

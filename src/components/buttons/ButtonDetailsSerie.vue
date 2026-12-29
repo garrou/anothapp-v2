@@ -22,7 +22,8 @@
 import { TOOLTIP_LOCATION, MAIN_COLOR } from '@/constants/style';
 import { INFO_ICON, USER_SHOW_ICON } from '@/constants/icons';
 import type { Serie } from '@/models/serie';
-import { computed, type PropType } from 'vue';
+import { useSerie } from '@/composables/serie';
+import { ref, onBeforeMount, type PropType } from 'vue';
 
 const props = defineProps({
     menuItem: { type: Boolean, default: false },
@@ -32,5 +33,11 @@ const props = defineProps({
     tooltipLocation: { type: String as PropType<"left" | "bottom">, default: TOOLTIP_LOCATION },
 });
 
-const exists = computed(() => false);
+const { getSerieFromCache } = useSerie();
+
+const exists = ref(false);
+
+onBeforeMount(async () => {
+    if (props.toSerie) exists.value = !!await getSerieFromCache(props.serie.id);
+});
 </script>

@@ -8,7 +8,7 @@
                 <button-favorite-serie :serie-id="serie.id" />
                 <button-list-serie :serie="serie" />
                 <button-add-to-playlist :serie-id="serie.id" />
-                <button-details-serie :serie="serie" menu-item to-serie />
+                <button-details-serie :serie="serie" to-serie />
             </div>
 
             <pill-tabs v-model="tab" class="mb-4" :tabs="DETAILS_TABS" />

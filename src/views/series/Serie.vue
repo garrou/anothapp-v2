@@ -51,7 +51,7 @@
                 <button-favorite-serie :serie-id="id" />
 
                 <base-menu open-on-click>
-                    <button-details-serie :serie="infos.serie" menu-item />
+                    <button-details-serie :serie="infos.serie" menu-item to-discover />
                     <button-update-serie :serie="infos.serie" menu-item @update="updateModal = true" />
                     <v-list-item :prepend-icon="FRIENDS_ICON" title="Amis qui regardent cette série"
                         @click="openFriendsModal" />

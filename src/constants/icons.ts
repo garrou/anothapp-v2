@@ -89,3 +89,5 @@ export const LOGOUT_ICON = "mdi-logout";
 export const AUTO_ACCEPT_ICON = "mdi-account-check-outline";
 
 export const GENRE_MATCH_ICON = "mdi-tag-heart-outline";
+
+export const USER_SHOW_ICON = "mdi-video-account";

@@ -1,7 +1,7 @@
 <template>
     <v-btn v-if="primary && exists" class="add-btn--done" color="primary" disabled :prepend-icon="CHECK_ICON"
         rounded="pill" variant="tonal">
-        Déjà ajoutée
+        Ajoutée
     </v-btn>
 
     <v-btn v-else-if="primary" class="add-btn--primary" color="primary" :prepend-icon="ADD_ICON" rounded="pill"
